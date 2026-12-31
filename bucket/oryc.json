@@ -4,7 +4,6 @@
     "homepage": "https://oryc.app",
     "license": "MIT",
     "notes": [
-        "For files over SSH or WSL, start the bridge: oryc bridge start",
         "Before updating, stop it: oryc bridge stop"
     ],
     "architecture": {
